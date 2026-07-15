@@ -1,0 +1,2 @@
+# Censo_Hospitalar
+ANÁLISE DE TEMPO MÉDIO DE PERMANÊNCIA (TMP)
